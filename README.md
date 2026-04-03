@@ -20,7 +20,7 @@
 Install the package via [Composer](https://getcomposer.org/):
 
 ```bash
-composer require devmoath/jql-builder
+composer require bbs-lab/jql-builder
 ```
  
 ---
